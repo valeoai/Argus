@@ -1,0 +1,20 @@
+# SPDX-FileCopyrightText: 2026 Valeo
+# SPDX-License-Identifier: Apache-2.0
+# Odyssey agent config for Argus (Odyssey's docs/porting.md; odyssey/README.md). Relative paths are from this file.
+# ARGUS_WEIGHTS: a release checkpoint file, argus_dinov2_vitb14.pth (Argus+) or argus_dinov2_vits14.pth.
+# The adapter builds no Hydra agent: navsim's constant_velocity_agent yaml only satisfies Odyssey's path check.
+model:
+  name: argus
+  python: ${ODYSSEY_PLANNER_PY}
+  repo: ${ODYSSEY_ZOO_ROOT}/models/navsim
+  agent_config: constant_velocity_agent
+  checkpoint: ${ARGUS_WEIGHTS}
+  adapter: argus_odyssey.py:ArgusPlanner
+  extra_pythonpath: [..]
+history_times_s: [-1.5, -1.0, -0.5, 0.0]
+camera_times_s: {CAM_F0: [0.0], CAM_B0: [0.0], CAM_L0: [0.0], CAM_R0: [0.0]}
+navigation: {driving_command: false, sd_route: features}
+output: {plan_dt: 0.3, shape: [10, 3]}
+feature_shapes:
+  route_centerline: [1, 120, 5]
+  route_centerline_mask: [1, 120]

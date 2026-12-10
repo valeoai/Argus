@@ -1,0 +1,2 @@
+[navsafe.policies]
+argus = argus_navsafe:ArgusSensorPolicy

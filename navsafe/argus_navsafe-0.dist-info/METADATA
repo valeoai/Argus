@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: argus-navsafe
+Version: 0
+Summary: Argus as a NavSafe-infty policy (navsafe/argus_navsafe.py), found on PYTHONPATH
+License: Apache-2.0

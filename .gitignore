@@ -2,3 +2,8 @@
 # Guard against re-committing a built or checked-out copy into main.
 /docs/
 /assets/
+
+__pycache__/
+*.pyc
+*.pth
+/release/

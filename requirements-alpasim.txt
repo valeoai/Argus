@@ -1,0 +1,4 @@
+# The AlpaSim driver (alpasim/), on top of requirements.txt. Alpasim_garage's `alpasim` env already has all of these.
+grpcio
+protobuf>=4,<5
+# alpasim_grpc (Apache-2.0, NVIDIA) is not on PyPI: it comes with your AlpaSim checkout, whose setup installs it.

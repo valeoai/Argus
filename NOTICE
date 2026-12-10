@@ -1,0 +1,12 @@
+Argus
+Copyright 2026 Valeo
+
+This product includes software developed by Valeo (valeo.ai, https://valeoai.github.io/).
+
+At run time, Argus loads DINOv2 image backbones that the user downloads from
+the Hugging Face Hub (timm/vit_small_patch14_reg4_dinov2.lvd142m and
+timm/vit_base_patch14_reg4_dinov2.lvd142m).
+DINOv2: Copyright (c) Meta Platforms, Inc. and affiliates.
+Licensed under the Apache License, Version 2.0.
+The Argus checkpoints contain low-rank adaptation (LoRA) and other parameters
+trained on top of DINOv2. They do not contain DINOv2's own weights.
